@@ -225,3 +225,39 @@ footer a { color: var(--gold-soft); }
   .features { grid-template-columns: 1fr; }
   h2 { font-size: 27px; }
 }
+
+/* ===== Крупнее и контрастнее (для удобного чтения, 26.12.2026) ===== */
+:root { --muted: #464c5e; }
+body { font-size: 21px; line-height: 1.7; }
+.logo { font-size: 26px; }
+.nav a { font-size: 19px; }
+.hero h1 { font-size: 54px; font-weight: bold; }
+.hero p { font-size: 23px; }
+h2 { font-size: 40px; font-weight: bold; }
+.book h3 { font-size: 34px; font-weight: bold; }
+.book .meta { font-size: 19px; }
+.lang { font-size: 18px; padding: 6px 14px; }
+.btn { font-size: 21px; font-weight: bold; padding: 16px 26px; border-radius: 14px; }
+.note { font-size: 18px; }
+.back p { font-size: 23px; }
+.back .lead { font-size: 26px; font-weight: bold; }
+.feature b { font-size: 22px; }
+.feature span { font-size: 19px; }
+blockquote { font-size: 23px; }
+blockquote small { font-size: 18px; }
+.disclaimer { font-size: 19px; }
+footer { font-size: 18px; }
+
+@media (max-width: 720px) {
+  body { font-size: 20px; }
+  .hero h1 { font-size: 40px; }
+  .hero p { font-size: 21px; }
+  h2 { font-size: 32px; }
+  .book h3 { font-size: 30px; }
+  .btn { display: block; text-align: center; margin: 10px 0; font-size: 21px; }
+  .nav { gap: 14px; }
+  .nav a { font-size: 18px; }
+}
+@media (max-width: 720px) {
+  .book, .thanks, .back { padding: 20px; }
+}
